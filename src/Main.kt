@@ -3,6 +3,6 @@ fun main (args: Array<String>) {
 
     val temperature = Temperature()
 
-    println("Current Temperature is: ${temperature.getTemp(type = TempType.CEL)}")
+    print("Current Temperature is: ${temperature.getTemp(type = TempType.CEL)}")
 
 }
